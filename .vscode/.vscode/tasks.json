@@ -1,0 +1,50 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Mapping: Test student_cell.py",
+			"type": "shell",
+			"command": "/wrk/ros/install/mapping/lib/mapping/test_cell"
+		},
+		{
+			"label": "Mapping: Test student_mapping.py",
+			"type": "shell",
+			"command": "/wrk/ros/install/mapping/lib/mapping/test_mapping"
+		},
+		{
+			"label": "Mapping: Run Simulation",
+			"type": "shell",
+			"command": "killall -9 ruby; ros2 launch mapping mapping.launch.py"
+		},
+		{
+			"label": "MCL: Run Simulation",
+			"type": "shell",
+			"command": "killall -9 ruby; ros2 launch mcl mcl.launch.py"
+		},
+		{
+			"label": "Path Planning: Run simulation",
+			"type": "shell",
+			"command": "killall -9 ruby; source /opt/ros/jazzy/setup.bash; ros2 launch path_planning path_planning.launch.py"
+		},
+		{
+			"label": "Path Planning: Run Path Planning and Mapping simulation",
+			"type": "shell",
+			"command": "killall -9 ruby; source /opt/ros/jazzy/setup.bash; ros2 launch path_planning unknown_map_planning.launch.py"
+		},
+		{
+			"label": "Path Planning: Test Implementation",
+			"type": "shell",
+			"command": "killall -9 ruby; source /opt/ros/jazzy/setup.bash; ros2 launch path_planning test_code.launch.py"
+		},
+		{
+			"label": "ROS2 Complex: 0/0 Spawn",
+			"type": "shell",
+			"command": "killall -9 ruby; source /opt/ros/jazzy/setup.bash; ros2 launch ros_student ros_gz_node.launch.py "
+		},
+		{
+			"label": "ROS2 Complex: Object Spawn",
+			"type": "shell",
+			"command": "killall -9 ruby; source /opt/ros/jazzy/setup.bash; ros2 launch ros_student ros_gz_node_spawn_on_obj.launch.py"
+		}
+	]
+}

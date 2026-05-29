@@ -1,0 +1,23 @@
+{
+    "tabs": [
+      {
+        "type": "file",
+        "uri": "/home/jovyan/work/mcl/mcl_run_parameters.py",
+        "viewColumn": 1,
+        "active": false
+      },
+      {
+        "type": "file",
+        "uri": "/home/jovyan/work/mcl/student_particle_filter.py",
+        "viewColumn": 1,
+        "active": true
+      },
+      {
+        "type": "terminal", 
+        "name": "Welcome", 
+        "command": "welcome to the practical course. Please use the task manager on the left panel to launch the simulation with your implemented algorithms. To see the GUI of the running simulation please open the VNC from the JupyterLab tab of your browser.", 
+        "viewColumn": 1, 
+        "location": "panel"
+      }
+    ]
+  }
